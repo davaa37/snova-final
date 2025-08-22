@@ -1,0 +1,72 @@
+    document.addEventListener('DOMContentLoaded', () => {
+        const form = document.getElementById('registrationForm');
+        const message = document.getElementById('message');
+        const switchToLogin = document.getElementById('switchToLogin');
+
+        if (switchToLogin) {
+            switchToLogin.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.location.href = "login.html";
+            });
+        }
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const firstName = document.getElementById('firstName').value.trim();
+            const email = document.getElementById('email').value.trim().toLowerCase();
+            const password = document.getElementById('password').value.trim();
+
+            if (!firstName || !email || !password) {
+                return showMessage("Заполните все поля", "red");
+            }
+
+            if (!validateEmail(email)) {
+                return showMessage("Введите корректный email", "red");
+            }
+
+            if (password.length < 6) {
+                return showMessage("Пароль должен быть не менее 6 символов", "red");
+            }
+
+            const users = JSON.parse(localStorage.getItem('users')) || [];
+            if (users.some(user => user.email === email)) {
+                return showMessage("Этот email уже зарегистрирован", "red");
+            }
+
+            const newUser = {
+                id: Date.now(),
+                firstName,
+                email,
+                password
+            };
+
+            users.push(newUser);
+            localStorage.setItem('users', JSON.stringify(users));
+            localStorage.setItem('isLoggedIn', 'true');
+            localStorage.setItem('currentUser', JSON.stringify({
+                firstName,
+                email
+            }));
+
+            showMessage("Регистрация успешна! Перенаправление...", "green");
+            
+            setTimeout(() => {
+                window.location.href = "menu.html";
+            }, 1500);
+        });
+
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        function showMessage(text, color) {
+            message.textContent = text;
+            message.style.color = color;
+            message.style.display = "block";
+            setTimeout(() => {
+                message.style.display = "none";
+            }, 3000);
+        }
+    });

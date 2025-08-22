@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/x-icon" href="../img/картинка_в_header-removebg-preview.png">
+    <link rel="stylesheet" href="/css/hh.css">
+    <title>RIDE ACTION</title>
+</head>
+<body>
+     <header>
+        <div class="head">
+            <img src="/img/картинка_в_header-removebg-preview.png" alt="" class="img1">
+            <h1 class="gh">Бесплатная доставка от 6000₽</h1>
+        </div>
+    </header>
+    <H1>Деки:</H1>
+    
+    
+    <div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/aaa/kjmm1rib40vsars3gpn9ge8s2pup742i.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">8 490 ₽</p>
+        <p class="logg">ДЕКА TECH TEAM KVANT V3<br>BLACK </p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/7f0/11sd7xs2wdxp0zmq8vjoca1fgmkoi561.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">24 650 ₽</p>
+        <p class="logg">ДЕКА ETHIC PANDEMONIUM V2<br>500 BLACK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/4a9/n0naxq7w32hamju2vsoubzaw5yetj94z.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 290 ₽</p>
+        <p class="logg">ДЕКА TECH TEAM<br>PROVOKATOR 45 BLACK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/58d/hoqolxyn4080nk14plslmbvtgcesrb5w.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 990 ₽</p>
+        <p class="logg">ДЕКА TECH TEAM ZEFIR LITE<br>V2 47 BLACK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>
+
+<div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/bf5/h2apfxb9v4miv4d41xmu3uxi4ku612lh.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 990 ₽</p>
+        <p class="logg">ДЕКА TECH TEAM ZEFIR LITE<br>V2 47 RAW</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/f3b/uxnl2g49795z9bk3mxw31u83jbnamsnb.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">5 990 ₽</p>
+        <p class="logg">ДЕКА TECH TEAM<br>PROVOKATOR 50 PURPLE</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/224/ki40c2sr2gbly9jt8iy8odty8v7tmn90.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 990 ₽</p>
+        <p class="logg">ДЕКА TECH TEAM<br>THUNDERSTRUCK BLACK 6X22</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/2ed/s7283sfdiziyupz6gb0h1kjhvp3737rj.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 290 ₽</p>
+        <p class="logg">ДЕКА TECH TEAM<br>PROVOKATOR 47 СИНИЙ / <br>ЗЕЛЕНЫЙ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>     
+
+
+   
+
+    </div>
+
+    <script>
+  // Получаем все кнопки "В корзину"
+  const buttons = document.querySelectorAll('.baton');
+  const cartKey = 'cart';
+
+  // Получаем корзину из localStorage или пустой массив
+  let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+
+  // Функция отрисовки корзины (можно вынести куда-то на страницу)
+  function renderCart() {
+    // Для примера — просто логируем в консоль
+    console.clear();
+    console.log('Корзина:', cart);
+  }
+
+  // Функция добавления товара в корзину
+  function addToCart(product) {
+    // Проверяем, есть ли уже этот товар в корзине
+   product.quantity = 1;
+cart.push(product);
+
+    localStorage.setItem(cartKey, JSON.stringify(cart));
+    renderCart();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.card1');
+      const title = card.querySelector('.info1 .logg:nth-child(2)').textContent;
+      const price = card.querySelector('.info1 .logg:nth-child(1)').textContent;
+      const img = card.querySelector('img').src;
+
+      addToCart({title, price, img});
+      alert(`Товар "${title}" добавлен в корзину!`);
+    });
+  });
+
+  // Отрисовываем корзину при загрузке
+  renderCart();
+</script>
+</body>
+</html>

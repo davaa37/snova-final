@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/x-icon" href="../img/картинка_в_header-removebg-preview.png">
+    <link rel="stylesheet" href="/css/nine.css">
+    <title>RIDE ACTION</title>
+</head>
+<body>
+     <header>
+        <div class="head">
+            <img src="/img/картинка_в_header-removebg-preview.png" alt="" class="img1">
+            <h1 class="gh">Бесплатная доставка от 6000₽</h1>
+        </div>
+    </header>
+    <H1 >Колеса:</H1>
+    
+    
+    <div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/6ab/a182yfq19988yce75e0ovtduse2ukbmw.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">2 490 ₽</p>
+        <p class="logg">КОЛЕСО DROP ELEMENT<br>PURPLE </p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/85d/eun44ahwbsmnpie2s6t4omg38v4gyx3y.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">2 490 ₽</p>
+        <p class="logg">КОЛЕСО DROP ELEMENT<br>POLISHED</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/554/aqeeode354w1vxre20q7zhp6kmmqxegk.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 995 ₽</p>
+        <p class="logg">КОЛЕСО DROP ELEMENT<br>POLISHED</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/6b5/52zx66hs0ri6po58a71df9g3knmjbzjw.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 995 ₽</p>
+        <p class="logg">КОЛЕСО DROP MUSHROOMS <br>BLACK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>
+
+<div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/f46/ylnj743nkhp7exsqit1vhh401rtlsecf.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 995 ₽</p>
+        <p class="logg">КОЛЕСО DROP DONUT PURPLE<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/94b/jv5mfow9ikrkxatry25xyv18nyers9b5.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 995 ₽</p>
+        <p class="logg">КОЛЕСО DROP DONUT BLACK<br>PURPLE</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/0a0/bt7353vtyfq1v3qjkv212dz7j2r30dzu.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">2 190 ₽</p>
+        <p class="logg">КОЛЕСО TECH TEAM ALOE<br>NEOCHROME 110*24мм</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/3a2/4rlhnwclitfbo8j7ey5zlnv8newprxmq.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 690 ₽</p>
+        <p class="logg">КОЛЕСО TECH TEAM CAT<br>BLACK 110*24мм</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>     
+
+
+   
+
+    </div>
+
+    <script>
+  // Получаем все кнопки "В корзину"
+  const buttons = document.querySelectorAll('.baton');
+  const cartKey = 'cart';
+
+  // Получаем корзину из localStorage или пустой массив
+  let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+
+  // Функция отрисовки корзины (можно вынести куда-то на страницу)
+  function renderCart() {
+    // Для примера — просто логируем в консоль
+    console.clear();
+    console.log('Корзина:', cart);
+  }
+
+  // Функция добавления товара в корзину
+  function addToCart(product) {
+    // Проверяем, есть ли уже этот товар в корзине
+   product.quantity = 1;
+cart.push(product);
+
+    localStorage.setItem(cartKey, JSON.stringify(cart));
+    renderCart();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.card1');
+      const title = card.querySelector('.info1 .logg:nth-child(2)').textContent;
+      const price = card.querySelector('.info1 .logg:nth-child(1)').textContent;
+      const img = card.querySelector('img').src;
+
+      addToCart({title, price, img});
+      alert(`Товар "${title}" добавлен в корзину!`);
+    });
+  });
+
+  // Отрисовываем корзину при загрузке
+  renderCart();
+</script>
+</body>
+</html>

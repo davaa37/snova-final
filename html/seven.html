@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/x-icon" href="../img/картинка_в_header-removebg-preview.png">
+    <link rel="stylesheet" href="/css/seven.css">
+    <title>RIDE ACTION</title>
+</head>
+<body>
+     <header>
+        <div class="head">
+            <img src="/img/картинка_в_header-removebg-preview.png" alt="" class="img1">
+            <h1 class="gh">Бесплатная доставка от 6000₽</h1>
+        </div>
+    </header>
+    <H1 >Вилки:</H1>
+    
+    
+    <div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/142/qc6kxta1o8ja3mvh4rfh07zpxurc7wqh.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">6 490 ₽</p>
+        <p class="logg">ВИЛКА DROP ILLUSION<br>SCS/HIC BLACK </p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/416/5tbkqcr7ddsx97olr4g0gu3ahiqo44s0.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">6 490 ₽</p>
+        <p class="logg">ВИЛКА DROP ILLUSION<br>SCS/HIC PURPLE</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/a21/0bxrgvwb0h8hatb0ilkyi2abshwswteo.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">6 490 ₽</p>
+        <p class="logg">ВИЛКА DROP ILLUSION<br>SCS/HIC POLISHED</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/025/4h43rjg83fhpa67o0ljscsqtahy56bh7.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">5 990 ₽</p>
+        <p class="logg">ВИЛКА КОМЕТА ЭКЛИПС V2 <br>ФИОЛЕТОВАЯ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>
+
+<div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/7f7/5f4zna43829evje408avwn9ndoop8fk0.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">5 990 ₽</p>
+        <p class="logg">ВИЛКА КОМЕТА ЭКЛИПС V2<br>ЧЕРНАЯ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/9b0/655a8axvouopz0u8efptenujv91pgbgg.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">5 990 ₽</p>
+        <p class="logg">ВИЛКА КОМЕТА ЭКЛИПС V2<br>ЗОЛОТАЯ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/iblock/a5b/900_900_1/mkealhuaocsxi2o7r78qf55153kw9t08.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">6 990 ₽</p>
+        <p class="logg">ВИЛКА TRUST PODIUM PURPLE<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/iblock/c1c/900_900_1/ogkkm1n3h5u4vzil1fx8l8sc3oqc44ej.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 000 ₽</p>
+        <p class="logg">ВИЛКА DRONE AEON V2 WHITE<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>     
+
+
+   
+
+    </div>
+
+    <script>
+  // Получаем все кнопки "В корзину"
+  const buttons = document.querySelectorAll('.baton');
+  const cartKey = 'cart';
+
+  // Получаем корзину из localStorage или пустой массив
+  let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+
+  // Функция отрисовки корзины (можно вынести куда-то на страницу)
+  function renderCart() {
+    // Для примера — просто логируем в консоль
+    console.clear();
+    console.log('Корзина:', cart);
+  }
+
+  // Функция добавления товара в корзину
+  function addToCart(product) {
+    // Проверяем, есть ли уже этот товар в корзине
+   product.quantity = 1;
+cart.push(product);
+
+    localStorage.setItem(cartKey, JSON.stringify(cart));
+    renderCart();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.card1');
+      const title = card.querySelector('.info1 .logg:nth-child(2)').textContent;
+      const price = card.querySelector('.info1 .logg:nth-child(1)').textContent;
+      const img = card.querySelector('img').src;
+
+      addToCart({title, price, img});
+      alert(`Товар "${title}" добавлен в корзину!`);
+    });
+  });
+
+  // Отрисовываем корзину при загрузке
+  renderCart();
+</script>
+</body>
+</html>

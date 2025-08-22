@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/x-icon" href="../img/картинка_в_header-removebg-preview.png">
+    <link rel="stylesheet" href="/css/five.css">
+    <title>RIDE ACTION</title>
+</head>
+<body>
+     <header>
+        <div class="head">
+            <img src="/img/картинка_в_header-removebg-preview.png" alt="" class="img1">
+            <h1 class="gh">Бесплатная доставка от 6000₽</h1>
+            <a class="gl" href="/html/menu.html">главная</a>
+              <a href="../html/busket.html"><h1 class="gg2">🛒</h1></a> 
+        </div>
+    </header>
+    <H1 >Зажимы:</H1>
+    
+    
+    <div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/10d/9q8h3qy965kg24lnpsna765i4mx4tl7c.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">2 590 ₽</p>
+        <p class="logg">ДВОЙНОЙ ЗАЖИМ DROP<br>PURPLE </p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/fe5/dgngjuga0s1isn880eftsd4myu6h6ebw.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">2 590 ₽</p>
+        <p class="logg">ДВОЙНОЙ ЗАЖИМ DROP<br>BLACK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/040/x25ej5g6jvy3t9et4d6ugw9dp5p84qwu.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">4 590 ₽</p>
+        <p class="logg">ЗАЖИМ ETHIC SYLPHE CLAMP<br>V2 31.8 BLACK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/da5/6bagkmojkw95p4tpe2txoos8mo2yfzbc.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">4 590 ₽</p>
+        <p class="logg">ЗАЖИМ ETHIC SYLPHE CLAMP <br>V2 31.8 CHROME BLUE</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>
+
+<div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/700/m497z43mxfw31w4r13rbx8jhpk7ym020.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 690 ₽</p>
+        <p class="logg">ЗАЖИМ ETHIC VALKYRIA<br>NEOCHROME</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/091/7lrd9g6pwcdtj323ff3jq1obeytuwqrl.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 990 ₽</p>
+        <p class="logg">ДВОЙНОЙ ЗАЖИМ КОМЕТА <br>ХРОМ СИНИЙ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/b46/n7c6tkllgmu1kjvqdxpu74t02txkzs66.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 990 ₽</p>
+        <p class="logg">ДВОЙНОЙ ЗАЖИМ КОМЕТА<br>ФИОЛЕТОВЫЙ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/8e3/9k938catk24vbhk8atxde2cutfcqwb5e.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">2 800 ₽</p>
+        <p class="logg">ЗАЖИМ BLUNT FORGED OIL<br>SLICK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>     
+
+
+   
+
+    </div>
+
+    <script>
+  // Получаем все кнопки "В корзину"
+  const buttons = document.querySelectorAll('.baton');
+  const cartKey = 'cart';
+
+  // Получаем корзину из localStorage или пустой массив
+  let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+
+  // Функция отрисовки корзины (можно вынести куда-то на страницу)
+  function renderCart() {
+    // Для примера — просто логируем в консоль
+    console.clear();
+    console.log('Корзина:', cart);
+  }
+
+  // Функция добавления товара в корзину
+  function addToCart(product) {
+    // Проверяем, есть ли уже этот товар в корзине
+   product.quantity = 1;
+cart.push(product);
+
+    localStorage.setItem(cartKey, JSON.stringify(cart));
+    renderCart();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.card1');
+      const title = card.querySelector('.info1 .logg:nth-child(2)').textContent;
+      const price = card.querySelector('.info1 .logg:nth-child(1)').textContent;
+      const img = card.querySelector('img').src;
+
+      addToCart({title, price, img});
+      alert(`Товар "${title}" добавлен в корзину!`);
+    });
+  });
+
+  // Отрисовываем корзину при загрузке
+  renderCart();
+</script>
+</body>
+</html>

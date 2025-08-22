@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/x-icon" href="../img/картинка_в_header-removebg-preview.png">
+    <link rel="stylesheet" href="/css/nine.css">
+    <title>RIDE ACTION</title>
+</head>
+<body>
+     <header>
+        <div class="head">
+            <img src="/img/картинка_в_header-removebg-preview.png" alt="" class="img1">
+            <h1 class="gh">Бесплатная доставка от 6000₽</h1>
+        </div>
+    </header>
+    <H1 >Шкурки:</H1>
+    
+    
+    <div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/689/biiq960mpfqy4hc7x9tui2tqgoua0omb.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">890 ₽</p>
+        <p class="logg">ШКУРКА DROP MUSHROOMS<br> </p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/iblock/47b/900_900_1/n6ib7hsjkopwplp9fnt45r6as1rg4mna.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">890 ₽</p>
+        <p class="logg">ШКУРКА DROP MY WORLD<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/iblock/306/900_900_1/dt1lbip03wrbxy6c9vx14x8icneux73s.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">790 ₽</p>
+        <p class="logg">ШКУРКА RIDE ACTION ВСС<br>КРАСНАЯ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/3a8/c2dstrpy11vgzboal8995rgv0o08pvmi.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">890 ₽</p>
+        <p class="logg">ШКУРКА DROP MUSHROOMS <br>V2 PURPLE</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>
+
+<div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/iblock/1d7/900_900_1/hcazemd83hzxkis0rnwur7c41ejo0oh5.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">790 ₽</p>
+        <p class="logg">ШКУРКА RIDE ACTION КСД<br>ОГОНЬ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/iblock/3e7/900_900_1/x1j15alnyz5i2ss51mx7eaoen4h8tu3a.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">790 ₽</p>
+        <p class="logg">ШКУРКА RIDE ACTION ВСС<br>БЕЛО-ПРОЗРАЧНАЯ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/iblock/5f4/900_900_1/4wrcnhnxuj74ah45gzvqp2emvs67zths.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">790 ₽</p>
+        <p class="logg">ШКУРКА RIDE ACTION КСД<br>БАНАН</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/iblock/415/900_900_1/aj2wpt49kbl7unt14mj8rul8rqhz9f12.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">890 ₽</p>
+        <p class="logg">ШКУРКА DROP DESIRE<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>     
+
+
+   
+
+    </div>
+
+    <script>
+  // Получаем все кнопки "В корзину"
+  const buttons = document.querySelectorAll('.baton');
+  const cartKey = 'cart';
+
+  // Получаем корзину из localStorage или пустой массив
+  let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+
+  // Функция отрисовки корзины (можно вынести куда-то на страницу)
+  function renderCart() {
+    // Для примера — просто логируем в консоль
+    console.clear();
+    console.log('Корзина:', cart);
+  }
+
+  // Функция добавления товара в корзину
+  function addToCart(product) {
+    // Проверяем, есть ли уже этот товар в корзине
+   product.quantity = 1;
+cart.push(product);
+
+    localStorage.setItem(cartKey, JSON.stringify(cart));
+    renderCart();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.card1');
+      const title = card.querySelector('.info1 .logg:nth-child(2)').textContent;
+      const price = card.querySelector('.info1 .logg:nth-child(1)').textContent;
+      const img = card.querySelector('img').src;
+
+      addToCart({title, price, img});
+      alert(`Товар "${title}" добавлен в корзину!`);
+    });
+  });
+
+  // Отрисовываем корзину при загрузке
+  renderCart();
+</script>
+</body>
+</html>

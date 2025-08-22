@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/x-icon" href="../img/картинка_в_header-removebg-preview.png">
+    <link rel="stylesheet" href="/css/three.css">
+    <title>RIDE ACTION</title>
+</head>
+<body>
+     <header>
+        <div class="head">
+            <img src="/img/картинка_в_header-removebg-preview.png" alt="" class="img1">
+            <h1 class="gh">Бесплатная доставка от 6000₽</h1>
+        </div>
+    </header>
+    <H1 >Грипсы:</H1>
+    
+    
+    <div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/1db/suwckcla5g4vb1ig973bf46udsq5vx14.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 200 ₽</p>
+        <p class="logg">ГРИПСЫ ETHIC SLIM <br>ФИОЛЕТОВЫЙ / ЧЕРНЫЙ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/a80/i66evqthilb0c6q4fytze27kv5tn0yxy.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 100 ₽</p>
+        <p class="logg">ГРИПСЫ RIDE ACTION STORM <br>BLACK/WHITE</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/4de/v28yf0kc5pujl1xlxaovz5lo4j8i5tlm.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">990 ₽</p>
+        <p class="logg">ГРИПСЫ КОМЕТА ОМЕГА<br>СИНЕ-ФИОЛЕТОВЫЕ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/48c/sblpov5d01hlrcxvo5ixo6p39oswhc5e.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">990 ₽</p>
+        <p class="logg">ГРИПСЫ КОМЕТА ОМЕГА <br>ЧЕРНО-ФИОЛЕТОВЫЕ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>
+
+<div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/89f/e746795qz0eq4f0wq8x16mj7f4qfa4zi.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 200 ₽</p>
+        <p class="logg">ГРИПСЫ ETHIC RUBBER <br>СИНИЙ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/resize_cache/rbs.moyskladstocks/files/eefe72ab-ebed-4e66-b570-dbb869cc6a6b/c90940e50e916a18498ce9d799d8bb6a/cd8/900_900_1/c3o543cic1kejrlwt135ac1e2n3f0x96.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 890 ₽</p>
+        <p class="logg">ГРИПСЫ ODI SOFT SLX 160 <br>ФИОЛЕТОВЫЕ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/b80/bgkolm2q557ktwc8dhp95bxp1tc4w05m.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 200 ₽</p>
+        <p class="logg">ГРИПСЫ ETHIC SLIM ЧЕРНО- <br>СЕРЫЙ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/bc7/c0r1aov2afps7g2jghh01tx7yfatgzxm.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">1 290 ₽</p>
+        <p class="logg">ГРИПСЫ TILT TOPO TWO <br>СЕРЫЙ</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>     
+
+
+   
+
+    </div>
+
+    <script>
+  // Получаем все кнопки "В корзину"
+  const buttons = document.querySelectorAll('.baton');
+  const cartKey = 'cart';
+
+  // Получаем корзину из localStorage или пустой массив
+  let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+
+  // Функция отрисовки корзины (можно вынести куда-то на страницу)
+  function renderCart() {
+    // Для примера — просто логируем в консоль
+    console.clear();
+    console.log('Корзина:', cart);
+  }
+
+  // Функция добавления товара в корзину
+  function addToCart(product) {
+    // Проверяем, есть ли уже этот товар в корзине
+   product.quantity = 1;
+cart.push(product);
+
+    localStorage.setItem(cartKey, JSON.stringify(cart));
+    renderCart();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.card1');
+      const title = card.querySelector('.info1 .logg:nth-child(2)').textContent;
+      const price = card.querySelector('.info1 .logg:nth-child(1)').textContent;
+      const img = card.querySelector('img').src;
+
+      addToCart({title, price, img});
+      alert(`Товар "${title}" добавлен в корзину!`);
+    });
+  });
+
+  // Отрисовываем корзину при загрузке
+  renderCart();
+</script>
+</body>
+</html>

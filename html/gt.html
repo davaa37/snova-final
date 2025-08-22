@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/x-icon" href="../img/картинка_в_header-removebg-preview.png">
+    <link rel="stylesheet" href="/css/seven.css">
+    <title>RIDE ACTION</title>
+</head>
+<body>
+     <header>
+        <div class="head">
+            <img src="/img/картинка_в_header-removebg-preview.png" alt="" class="img1">
+            <h1 class="gh">Бесплатная доставка от 6000₽</h1>
+        </div>
+    </header>
+    <H1 >Вилки:</H1>
+    
+    
+    <div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/c15/dexsyjrhym7npgptm7a1i2w25fv4gpc8.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg"> 1 000 ₽</p>
+        <p class="logg">СБОРКА САМОКАТА<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/7f3/421hexqpcitc34l8408z4rdmd68ivpac.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">300 ₽</p>
+        <p class="logg">ОТПИЛ РУЛЯ (ВЫСОТА)<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/115/cwukqjs90jfrho4qqjt46b1zhzwzo45t.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">300 ₽</p>
+        <p class="logg">ПРОПИЛ В РУЛЕ<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/bc3/46kramtgy12987leb1pomzdrnvtcv1ah.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">250 ₽</p>
+        <p class="logg">УСТАНОВКА ШКУРКИ <br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>
+
+<div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/d4c/w2qfhvpewupm34vs78w9dmicrbq08waa.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">300 ₽</p>
+        <p class="logg">ОТПИЛ РУЛЯ (ШИРИНА)<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/380/zybqkhrta8jrk9joopd8s2j3npugpllx.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">250 ₽</p>
+        <p class="logg">УСТАНОВКА НАМОТОК<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/dc2/a4ojnn2ih43c2th4td5qjpfsz4r7ueuk.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">200 ₽</p>
+        <p class="logg">УСТАНОВКА ГРИПС<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/iblock/d8a/xpse5pyvjg4okkprxq67szsfndn6tdt0.PNG" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">300 ₽</p>
+        <p class="logg">ЗАМЕНА РУЛЕВОЙ<br></p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>     
+
+
+   
+
+    </div>
+
+    <script>
+  
+  const buttons = document.querySelectorAll('.baton');
+  const cartKey = 'cart';
+
+  
+  let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+
+  
+  function renderCart() {
+   
+    console.clear();
+    console.log('Корзина:', cart);
+  }
+
+  
+  function addToCart(product) {
+    
+   product.quantity = 1;
+cart.push(product);
+
+    localStorage.setItem(cartKey, JSON.stringify(cart));
+    renderCart();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.card1');
+      const title = card.querySelector('.info1 .logg:nth-child(2)').textContent;
+      const price = card.querySelector('.info1 .logg:nth-child(1)').textContent;
+      const img = card.querySelector('img').src;
+
+      addToCart({title, price, img});
+      alert(`Товар "${title}" добавлен в корзину!`);
+    });
+  });
+
+ 
+  renderCart();
+</script>
+</body>
+</html>

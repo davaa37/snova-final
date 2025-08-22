@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/x-icon" href="../img/картинка_в_header-removebg-preview.png">
+    <link rel="stylesheet" href="/css/four.css">
+    <title>RIDE ACTION</title>
+</head>
+<body>
+     <header>
+        <div class="head">
+            <img src="/img/картинка_в_header-removebg-preview.png" alt="" class="img1">
+            <h1 class="gh">Бесплатная доставка от 6000₽</h1>
+        </div>
+    </header>
+    <H1 >Рули:</H1>
+    
+    
+    <div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/4e3/uimjmyis04ibaci2113p0oikujwxdhit.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 390 ₽</p>
+        <p class="logg">РУЛЬ DROP ALPHA KINK BLACK <br>31.8 720*580 </p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/e16/6i9x509hkhobubhjiua39s0a8mae4vcv.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">12 590 ₽</p>
+        <p class="logg">РУЛЬ ETHIC WOLPERTINGER 67 <br>HIGH RAW</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/8fd/ghes3x3a2h8x71hcxqlh00kxzh2e4eo8.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 390 ₽</p>
+        <p class="logg">РУЛЬ DROP ALPHA FIRM BLACK<br>31.8 720*580</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/288/z7jwvby91weocakt1lsytd8moyzsmuz5.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 390 ₽</p>
+        <p class="logg">РУЛЬ DROP ALPHA BAR BLACK <br>31.8 620*560</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>
+
+<div class="container1">
+      <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/aa1/09kfiajnlp0jubiq8ef95usmnz1lhnrf.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">6 830 ₽</p>
+        <p class="logg">РУЛЬ ETHIC DRYADE V2 57 <br>HIGH BLACK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/68e/c2a4i9cz3yvqrgt620s4rjqhluz0w2qh.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">5 490 ₽</p>
+        <p class="logg">РУЛЬ RIDE 858 CARBON Y <br>MATT BLACK</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/694/oo2pju2ze1qyeuhocuph7ka339ts021f.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 390 ₽</p>
+        <p class="logg">РУЛЬ DROP ALPHA BAR RAW<br>31.8 720*580</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+ <div class="card1">
+        <img src="https://rideaction.ru/upload/webp/100/upload/iblock/16e/n8mfiurej436x352aw0874n20u3lorwj.webp" alt="" class="imege1">
+        <div class="info1">
+            <p class="logg">7 390 ₽</p>
+        <p class="logg">РУЛЬ DROP ALPHA KINK RAW<br>31.8 720*580</p>
+        <p>В наличии</p>
+        <button class="baton">В корзину</button> 
+        </div>
+      </div>
+
+
+    </div>     
+
+
+   
+
+    </div>
+
+    <script>
+  // Получаем все кнопки "В корзину"
+  const buttons = document.querySelectorAll('.baton');
+  const cartKey = 'cart';
+
+  // Получаем корзину из localStorage или пустой массив
+  let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+
+  // Функция отрисовки корзины (можно вынести куда-то на страницу)
+  function renderCart() {
+    // Для примера — просто логируем в консоль
+    console.clear();
+    console.log('Корзина:', cart);
+  }
+
+  // Функция добавления товара в корзину
+  function addToCart(product) {
+    // Проверяем, есть ли уже этот товар в корзине
+   product.quantity = 1;
+cart.push(product);
+
+    localStorage.setItem(cartKey, JSON.stringify(cart));
+    renderCart();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.card1');
+      const title = card.querySelector('.info1 .logg:nth-child(2)').textContent;
+      const price = card.querySelector('.info1 .logg:nth-child(1)').textContent;
+      const img = card.querySelector('img').src;
+
+      addToCart({title, price, img});
+      alert(`Товар "${title}" добавлен в корзину!`);
+    });
+  });
+
+  // Отрисовываем корзину при загрузке
+  renderCart();
+</script>
+</body>
+</html>
